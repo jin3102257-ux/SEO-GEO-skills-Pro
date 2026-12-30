@@ -1,0 +1,20 @@
+{
+  "project": "fictional-garden-en",
+  "site": "https://example.org",
+  "language": "en",
+  "entity": "Paper Orchard",
+  "aliases": ["Orchard Log"],
+  "topic": "How to store bulbs",
+  "intent": "storage",
+  "inventory_complete": true,
+  "demand_evidence": ["Fictional training question only"],
+  "inventory": [
+    {"title":"How to store bulbs","intent":"storage","url":"https://example.org/guide","state":"live","gap":"Missing instructions for labeling trays"}
+  ],
+  "approved_links": ["https://example.org/guide"],
+  "claims": [
+    {"id":"demo-1","claim":"The example sheet has a tray label field.","scope":"Fictional exercise only","status":"verified","source":"https://example.org/guide","checked":"2025-01-02","support":"Tray label | Date | Notes","expires":""}
+  ],
+  "used_claims":["demo-1"],
+  "required_images": []
+}

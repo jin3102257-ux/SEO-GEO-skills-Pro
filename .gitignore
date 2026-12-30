@@ -1,0 +1,16 @@
+.DS_Store
+.env*
+*.pem
+*.key
+*.log
+memory.md
+__pycache__/
+.venv/
+*.zip
+private/
+workspace/
+projects/
+raw/
+exports/
+credentials*
+*.local.*

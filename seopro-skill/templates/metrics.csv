@@ -1,0 +1,5 @@
+kind,date,platform,url,clicks,impressions,position,run_id,question,mentioned,recommended,cited
+search,2025-01-01,DemoSearch,https://example.org/guide,2,100,5,,,,,
+search,2025-01-02,DemoSearch,https://example.org/guide,1,20,8,,,,,
+ai,2025-01-02,DemoAnswer,https://example.org/guide,,,,r1,How do I store bulbs?,1,0,1
+ai,2025-01-02,DemoAnswer,,,,,r2,Which planting log should I use?,0,0,0

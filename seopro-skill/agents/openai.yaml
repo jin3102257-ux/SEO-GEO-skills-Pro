@@ -1,4 +1,4 @@
 interface:
-  display_name: "SEO Pro Skill"
-  short_description: "Automatic SEO content pipeline for products"
-  default_prompt: "Use $seopro-skill to turn my product info into a publish-ready SEO article."
+  display_name: "SEO Pro"
+  short_description: "Research and review evidence-backed SEO content"
+  default_prompt: "Use $seopro-skill to review my topic and recommend the next action."
